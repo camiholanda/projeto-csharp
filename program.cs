@@ -2,7 +2,7 @@
 {
     internal class Program
     {
-        static void Main()
+        static void Executar()
         {
             // Chama o método do arquivo 1-cubo-de-um-numero.cs
             //Arq1.Executar();
