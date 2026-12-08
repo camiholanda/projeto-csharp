@@ -1,7 +1,7 @@
 ﻿//variáveis
 int num, cubo;
 //entrada de dados do usuário
-Console.WriteLine(string:"Digite um número: ");
+Console.WriteLine("Digite um número:");
 // leitura do número digitado pelo usuário e processamento do cálculo do cubo
 num = int.Parse(Console.ReadLine()!);
 cubo = num * num * num;
