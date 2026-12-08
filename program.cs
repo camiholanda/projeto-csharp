@@ -4,9 +4,7 @@
     {
         static void Main(string[] args)
         {
-            Arq1.Executar();
-            Arq2.Executar();
-            Arq3.Executar();
+        
             Arq4.Executar();
         }
     }
