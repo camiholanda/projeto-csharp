@@ -4,5 +4,6 @@
     <Project Path="exercicio2/exercicio2.csproj" />
     <Project Path="exercicio3/exercicio3.csproj" />
     <Project Path="exercicio4/exercicio4.csproj" />
+    <Project Path="exercicio5/exercicio5.csproj" Id="382d0210-a7bd-424f-9458-848aae3dcb15" />
   </Folder>
 </Solution>
