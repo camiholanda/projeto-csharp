@@ -1,8 +1,8 @@
 <Solution>
   <Folder Name="/Exercicios/">
-    <Project Path="../exercicio1/exercicio1.csproj" Id="c2275ee5-5716-4bd5-b0f1-9704aaad38cd" />
-    <Project Path="../exercicio2/exercicio2.csproj" Id="de8187e4-2086-4b79-a78d-ca76dee7665e" />
-    <Project Path="../exercicio3/exercicio3.csproj" Id="84d667fd-e3c3-4fad-ac42-1eca985f1cdc" />
-    <Project Path="../exercicio4/exercicio4.csproj" Id="1e819996-c468-4d8b-9583-3bce2d8ffc64" />
+    <Project Path="exercicio1/exercicio1.csproj" />
+    <Project Path="exercicio2/exercicio2.csproj" />
+    <Project Path="exercicio3/exercicio3.csproj" />
+    <Project Path="exercicio4/exercicio4.csproj" />
   </Folder>
 </Solution>
