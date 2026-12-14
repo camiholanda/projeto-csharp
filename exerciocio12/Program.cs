@@ -1,1 +1,2 @@
-﻿//pendente algoritmo
+﻿//algoritmo para exercitar o método chines
+
