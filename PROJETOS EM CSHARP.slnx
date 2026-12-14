@@ -6,5 +6,6 @@
     <Project Path="exercicio4/exercicio4.csproj" />
     <Project Path="exercicio5/exercicio5.csproj" Id="382d0210-a7bd-424f-9458-848aae3dcb15" />
     <Project Path="exercicio6/exercicio6.csproj" Id="2d4e7b42-39cc-4112-9a59-4a325df55985" />
+    <Project Path="exercicio7/exercicio7.csproj" Id="bb1a1029-86ea-4e77-b8cc-cbfb67394764" />
   </Folder>
 </Solution>
